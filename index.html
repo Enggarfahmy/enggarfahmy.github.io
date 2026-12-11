@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enggar Fahmy Al-Hikam — Data Operations Specialist</title>
+<meta name="description" content="Data Operations Specialist: data cleaning, validation & QA. Live demos: CleanOps, OrderOps, SchoolOps.">
+<style>
+  :root { --text:#1a1a1a; --muted:#5b5b5b; --border:#e2e2e2; --accent:#1446a0; --surface:#fafafa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --text:#ececec; --muted:#a3a3a3; --border:#333; --accent:#7aa7e8; --surface:#1b1b1b; }
+    body { background:#111; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--text); line-height:1.55; }
+  main { max-width:680px; margin:0 auto; padding:48px 20px 64px; }
+  h1 { font-size:30px; margin:0; line-height:1.2; }
+  .role { color:var(--muted); font-size:16px; margin-top:6px; }
+  .intro { margin-top:16px; font-size:15.5px; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:16px; }
+  .chip { font-size:12.5px; padding:4px 11px; border:1px solid var(--border); border-radius:999px; background:var(--surface); }
+  h2 { font-size:13px; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); margin:34px 0 12px; }
+  .card { border:1px solid var(--border); border-radius:14px; padding:18px; background:var(--surface); margin-bottom:12px; }
+  .card-head { display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap; }
+  .card h3 { margin:0; font-size:17px; }
+  .demo { font-size:13.5px; font-weight:600; color:var(--accent); text-decoration:none; white-space:nowrap; }
+  .demo:hover { text-decoration:underline; }
+  .card p { margin:7px 0 0; font-size:14.5px; }
+  .metrics { color:var(--muted); font-size:13.5px; margin-top:9px; }
+  .metrics b { color:var(--text); }
+  .stack { color:var(--muted); font-size:12.5px; margin-top:9px; }
+  ul { margin:0; padding-left:18px; font-size:14.5px; }
+  li { margin-bottom:5px; }
+  a { color:var(--accent); }
+  footer { margin-top:36px; font-size:13.5px; color:var(--muted); }
+  footer a { text-decoration:none; }
+  footer a:hover { text-decoration:underline; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Enggar Fahmy Al-Hikam</h1>
+  <div class="role">Data Operations Specialist — data cleaning, validation &amp; QA</div>
+  <p class="intro">4 years as a school administration &amp; data operator, maintaining records for hundreds of students, teachers, and facilities with zero-discrepancy validation against source documents. I build small tools that catch data errors before they become reports.</p>
+  <div class="chips">
+    <span class="chip">Excel / Google Sheets</span>
+    <span class="chip">Python · pandas</span>
+    <span class="chip">SQL · DuckDB</span>
+    <span class="chip">Google Workspace</span>
+    <span class="chip">DAPODIK / ARKAS</span>
+  </div>
+
+  <h2>Projects</h2>
+
+  <div class="card">
+    <div class="card-head"><h3>CleanOps</h3><a class="demo" href="https://cleanops.streamlit.app/">Live demo →</a></div>
+    <p>Data cleaning tool: format standardization, duplicate &amp; empty-row detection, full audit trail.</p>
+    <div class="metrics">Sample run: <b>200 rows → 194 clean</b> · 768 cells standardized · 12 duplicates · 6 empty rows caught</div>
+    <div class="stack">Python · Streamlit · pandas · <a href="https://github.com/Enggarfahmy/cleanops-data-cleaning-tool">GitHub</a></div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>OrderOps</h3><a class="demo" href="https://orderops-tool.streamlit.app/">Live demo →</a></div>
+    <p>Order validation tool: 10 checks on completeness, format, price &amp; status consistency, plus payment reconciliation with Excel export.</p>
+    <div class="metrics"><b>10 validation rules</b> · reconciliation report · Excel export for follow-up</div>
+    <div class="stack">Python · Streamlit · pandas · DuckDB SQL</div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>SchoolOps</h3><a class="demo" href="https://schoolops.streamlit.app/">Live demo →</a></div>
+    <p>Student data validation: 12 domain rules (S01–S12) plus class-roster cross-check against the official list, built from real school-operator practice.</p>
+    <div class="metrics">Sample run: <b>600 students → 457 clean, 143 flagged</b> · 197 findings documented · 72 automated tests</div>
+    <div class="stack">Python · Streamlit · pandas · DuckDB SQL · <a href="https://github.com/Enggarfahmy/schoolops-student-data-validation-tool">GitHub</a></div>
+  </div>
+
+  <h2>Certifications</h2>
+  <ul>
+    <li><a href="https://coursera.org/share/3a46ff64b5fe7e0d2bd5ccd8f2a11f1f">Google Data Analytics Certificate</a></li>
+    <li><a href="https://www.dicoding.com/certificates/72ZDEOLWVPYW">Dicoding — Cloud and Generative AI Fundamentals</a></li>
+  </ul>
+
+  <footer>
+    Surakarta, Indonesia ·
+    <a href="mailto:enggarfahmyal@gmail.com">enggarfahmyal@gmail.com</a> ·
+    <a href="https://www.linkedin.com/in/enggarfahmy/">LinkedIn</a> ·
+    <a href="https://github.com/Enggarfahmy">GitHub</a>
+  </footer>
+</main>
+</body>
+</html>
